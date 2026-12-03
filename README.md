@@ -22,13 +22,18 @@ A dedicated showcase hub for my **custom-coded Minecraft Bedrock Edition add-ons
 
 ---
 
-## :envelope: Custom Add-On Commissions ($5)
+## :envelope: Custom Add-On Commissions
 
 Want a custom-coded Minecraft Bedrock add-on or pack built for your world or realm?
 
-- **Price:** **$5** per custom pack
+| Tier | Price | Code Limit |
+| :--- | :--- | :--- |
+| **Standard Pack** | **$5** | Up to **500 lines of code** |
+| **Unlimited Pack** | **$10** | **Unlimited lines of code** |
+
+- **Payment Method:** **Cash App only** (for now)
 - **Email:** [Oxtiicvibxs7078@outlook.com](mailto:Oxtiicvibxs7078@outlook.com)
-- **What to include:** Your Minecraft Bedrock version, what you want the add-on/script/UI to do, and any references or ideas.
+- **What to include:** Your Minecraft Bedrock version, your tier ($5 or $10), what you want the add-on/script/UI to do, and any references or ideas.
 
 
 ---
