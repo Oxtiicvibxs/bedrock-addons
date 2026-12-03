@@ -22,6 +22,17 @@ A dedicated showcase hub for my **custom-coded Minecraft Bedrock Edition add-ons
 
 ---
 
+## :envelope: Custom Add-On Commissions ($5)
+
+Want a custom-coded Minecraft Bedrock add-on or pack built for your world or realm?
+
+- **Price:** **$5** per custom pack
+- **Email:** [Oxtiicvibxs7078@outlook.com](mailto:Oxtiicvibxs7078@outlook.com)
+- **What to include:** Your Minecraft Bedrock version, what you want the add-on/script/UI to do, and any references or ideas.
+
+
+---
+
 ## :open_file_folder: Repository Layout
 
 ```text
