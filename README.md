@@ -32,7 +32,7 @@ Want a custom-coded Minecraft Bedrock add-on or pack built for your world or rea
 | **Unlimited Pack** | **$10** | **Unlimited lines of code** |
 
 - **Payment Method:** **Cash App only** (for now)
-- **Email:** [Oxtiicvibxs7078@outlook.com](mailto:Oxtiicvibxs7078@outlook.com)
+- **Email:** [oxtiicvibxs7078@gmail.com](mailto:oxtiicvibxs7078@gmail.com)
 - **What to include:** Your Minecraft Bedrock version, your tier ($5 or $10), what you want the add-on/script/UI to do, and any references or ideas.
 
 
